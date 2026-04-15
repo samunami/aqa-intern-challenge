@@ -1,12 +1,13 @@
 {
   "name": "aqa-intern-challenge",
   "version": "1.0.0",
-  "description": "Тестовое задание для AQA стажёра в компании учи",
-  "main": "index.js",
-  "scripts": {},
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "description": "Тестовое задание для AQA стажёра",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
   "devDependencies": {
     "@playwright/test": "^1.50.1",
     "@types/node": "^22.13.8"
